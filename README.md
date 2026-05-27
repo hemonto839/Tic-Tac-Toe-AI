@@ -35,11 +35,3 @@ The AI tries to choose the move with the highest score, while assuming that the 
 ## What I Learned
 
 Through this project, I learned how to manage game state using JavaScript arrays, check winning conditions, handle user interactions, and apply the Minimax algorithm to build an intelligent game bot. I also learned how recursion and backtracking work in a real project.
-
-## Future Improvements
-
-- Add difficulty levels
-- Add score tracking
-- Improve mobile responsiveness
-- Add sound effects
-- Add player name input
